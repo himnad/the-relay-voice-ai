@@ -1,0 +1,4 @@
+setting,questions,answer_runs,correct_cited_pct,wrong_pct,correct_refusal_pct,tokens_per_answer,TTFT_p50_ms,TTFT_p95_ms,total_p50_ms,total_p95_ms,retrieval_mean_ms,reranking_mean_ms
+A_baseline,8,16,87.5,12.5,0.0,not measured,21828.48,29465.67,22065.62,29669.37,9.94,0.0
+B_small_chunks,8,16,87.5,12.5,0.0,not measured,15796.1,19155.04,16067.06,19547.86,8.86,0.0
+C_reranked,8,16,87.5,12.5,0.0,not measured,24147.56,29662.68,24470.46,29803.47,9.5,694.51

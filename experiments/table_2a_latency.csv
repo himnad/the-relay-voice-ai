@@ -1,0 +1,6 @@
+source,scenario,requests,successful_requests,duration_seconds,offered_rate_requests_per_second,TTFT_p50_ms,TTFT_p95_ms,TTFT_p99_ms,total_p50_ms,total_p95_ms,total_p99_ms
+real,retrieval,48,48,not measured,not measured,19858.75,29432.2,30055.76,20294.23,29579.02,30280.65
+real,steady,15,6,not measured,not measured,1186.12,1806.44,1876.77,1258.79,1930.3,1984.72
+stand-in,burst,24,20,not measured,not measured,2622.18,4412.06,4416.97,4261.08,6027.54,6065.08
+stand-in,steady,12,12,not measured,not measured,823.73,853.88,875.08,2510.21,2563.75,2602.99
+stand-in,sustained_overload,40,20,not measured,not measured,2418.24,4032.47,4338.28,4082.02,5683.34,6021.51

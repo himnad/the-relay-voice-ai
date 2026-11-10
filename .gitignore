@@ -1,0 +1,16 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.DS_Store
+credentials.json
+token.json
+*.pickle
+results_backup.csv
+results_before_grades.csv
+results_before_id_fix.csv
+experiments/generated_answers_backup.csv
+experiments/retrieval_results_backup.csv

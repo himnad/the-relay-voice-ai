@@ -1,0 +1,4 @@
+request_id,http_status,external_latency_ms,limit_requests_header,remaining_requests,reset_requests,limit_tokens_header,remaining_tokens,reset_tokens,retry_after,prompt_tokens,completion_tokens,total_tokens,provider_queue_time_s,provider_total_time_s
+1,200,1255.78,1000,999,1m26.4s,8000,7823,1.327s,not provided,77,42,119,0.368112107,0.051668776
+2,200,967.18,1000,998,2m52.8s,8000,7823,1.327s,not provided,77,39,116,0.328068128,0.082814777
+3,200,924.57,1000,997,4m19.2s,8000,7823,1.327s,not provided,77,40,117,0.367453672,0.048655894

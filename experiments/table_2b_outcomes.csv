@@ -1,0 +1,6 @@
+source,scenario,requests,succeeded_pct,rate_limited_pct,timeout_given_up_pct,errors_pct,mean_retries_per_request,peak_queue,mean_tokens_in,mean_tokens_out,cost_per_1000_answers
+real,retrieval,48,100.0,0.0,0.0,0.0,0.0,not measured,not measured,not measured,not measured
+real,steady,15,40.0,0.0,60.0,60.0,0.0,not measured,not measured,not measured,not measured
+stand-in,burst,24,83.33,16.67,0.0,0.0,0.0,not measured,not measured,not measured,not measured
+stand-in,steady,12,100.0,0.0,0.0,0.0,0.0,not measured,not measured,not measured,not measured
+stand-in,sustained_overload,40,50.0,50.0,0.0,0.0,0.0,not measured,not measured,not measured,not measured
